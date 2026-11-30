@@ -9,13 +9,16 @@ frame, (4) craft in composition, light and colour, (5) a fresh angle rather
 than the most obvious pose and setting. Gate: PNG or JPEG, at most 1 MiB,
 at most 1024x1024 px.
 
-Decided entry: a tiny ginger kitten peeking out of a denim jacket chest
-pocket — head and two front paws over the pocket edge, huge amber eyes
-straight at the camera. Field study (32 submissions at build time): ~11 are
-kittens in cardboard boxes, most mid-yawn — the judge brief's own examples,
-copied by everyone. The pocket-passenger angle is the new gap: no pocket
-entries in the field, direct eye contact wins cuteness-at-a-glance, and the
-"tiny passenger" idea is a clear small story. Runner-up: cream kitten asleep
-hugging a plush toy mouse. No vision duel was run: the authorized judge route
-(judge-call.py) is text-only, and the vision-duel script was unavailable.
-Selection rests on leader study + lexicographic criteria scoring.
+Decided entry (CHANGED by parent after a vision duel, 1 Des 2026 ~00:40 WIB):
+a tiny cream kitten fast asleep on a knit blanket, hugging a little grey
+plush mouse — closed eyes, tiny paws wrapped around the toy, warm lamplight
+bokeh. Field study (32 submissions at build time): ~11 are kittens in
+cardboard boxes, most mid-yawn — the judge brief's own examples, copied by
+everyone. The original pick was a ginger kitten in a denim pocket ("pocket
+passenger"), chosen on leader study + lexicographic scoring with NO vision
+duel. The parent then ran the first vision duel for this bounty via
+judge-call.py with images (it DOES support images): pocket vs plush, GLM
+vision, 2x position-swapped — plush won 2-0, margins 2+2, position-consistent
+(run 1: B wins margin 2; run 2: A wins margin 2). Per the hard gate the entry
+was switched to the duel winner (plush); the pocket image is kept in
+cutest-cat-cands/ as the beaten finalist.
