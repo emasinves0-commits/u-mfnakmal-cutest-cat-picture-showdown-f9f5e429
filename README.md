@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/emasinves0-commits/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/leaderboard)
 [![reward](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/emasinves0-commits/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/reward.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
 
-One AI-generated picture of a tiny ginger kitten peeking out of a denim jacket pocket — the pocket passenger — for make.fun's "Cutest Cat Picture Showdown" bounty, $2 in USDC.
+One AI-generated picture of a tiny cream kitten fast asleep on a knit blanket, hugging a little grey plush mouse — the sleeping hug — for make.fun's "Cutest Cat Picture Showdown" bounty, $2 in USDC.
 
 ## Run it
 
