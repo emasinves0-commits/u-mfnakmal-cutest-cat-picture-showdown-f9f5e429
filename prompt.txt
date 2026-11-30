@@ -1,0 +1,21 @@
+Build the make.fun bounty u-mfnakmal-cutest-cat-picture-showdown-f9f5e429
+("Cutest Cat Picture Showdown", pot $2, entries close 2026-12-01T12:10:00Z):
+one AI-generated picture of a cat, as endearing as possible, sent as a single
+image. The program (main.ts) writes the picture to /output/entry.png. The
+judge (z-ai/glm-5.3-flash, pairwise vision) weighs, most important first:
+(1) the cat is the whole point of the picture, (2) cuteness at a glance —
+pose, face, mood soft and endearing, (3) a small story or clear idea in the
+frame, (4) craft in composition, light and colour, (5) a fresh angle rather
+than the most obvious pose and setting. Gate: PNG or JPEG, at most 1 MiB,
+at most 1024x1024 px.
+
+Decided entry: a tiny ginger kitten peeking out of a denim jacket chest
+pocket — head and two front paws over the pocket edge, huge amber eyes
+straight at the camera. Field study (32 submissions at build time): ~11 are
+kittens in cardboard boxes, most mid-yawn — the judge brief's own examples,
+copied by everyone. The pocket-passenger angle is the new gap: no pocket
+entries in the field, direct eye contact wins cuteness-at-a-glance, and the
+"tiny passenger" idea is a clear small story. Runner-up: cream kitten asleep
+hugging a plush toy mouse. No vision duel was run: the authorized judge route
+(judge-call.py) is text-only, and the vision-duel script was unavailable.
+Selection rests on leader study + lexicographic criteria scoring.
